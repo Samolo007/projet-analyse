@@ -14,7 +14,7 @@ Ce projet analyse 10 000 films du jeu de données TMDB Top Rated. Il répond à 
 - **Jeu de données :** « TMDB Top Rated 10000 MOVIES DATASET 2026 », Kaggle
 - **Lien :** https://www.kaggle.com/datasets/dhritisisodia/tmdb-top-10000-movies-dataset-2026
 - **Licence :** CC0 (domaine public)
-- **Date de téléchargement :** ___
+- **Date de téléchargement :** 23 novembre 2026
 - **Fichier d'origine :** `tmdb_top_10k_movies_2026_csv.csv` sur Kaggle. Dans ce dépôt, il est enregistré sous le nom `data/raw/tmdb_top_10k_movies_2026.csv.csv`.
 
 ## Structure du dépôt
